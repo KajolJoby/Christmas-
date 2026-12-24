@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twinkle Tree Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🎄 Twinkle Tree Studio</h1>
+<main>
+  <svg id="stage" viewBox="0 0 400 520" role="img" aria-label="Your Christmas tree">
+    <defs><radialGradient id="glow"><stop offset="0" stop-color="#fffdf2"/><stop offset=".3" stop-color="#ffedbd" stop-opacity=".8"/><stop offset="1" stop-color="#ffd47a" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="200" cy="300" rx="210" ry="230" fill="url(#glow)" opacity=".35"/>
+    <g id="forest"></g>
+    <g id="snow" fill="#fff"></g>
+    <ellipse cx="200" cy="520" rx="330" ry="75" fill="#fbf0dc"/>
+    <g id="all">
+      <path d="M178 420h44v58h-44z" fill="#7a4a25"/>
+      <path id="tree" stroke-linejoin="round" stroke-width="12"/>
+      <g id="foliage"></g>
+      <g id="decos"></g>
+      <g id="topper"></g>
+    </g>
+    <g id="gifts"></g>
+    <text id="wish" x="200" y="34" text-anchor="middle" fill="#ffd34d" font-size="20"></text>
+  </svg>
+  <aside>
+    <h2>Tree style</h2><div class="row" id="styles"></div>
+    <h2>Decoration</h2><div class="row" id="tools"></div>
+    <h2>Colour</h2><div class="row" id="colors"></div>
+    <h2>Magic</h2>
+    <div class="row">
+      <button id="auto">✨ Auto decorate</button><button id="lights">💡 Lights on</button>
+      <button id="twinkle-gold">🌟 Twinkle on</button><button id="snowBtn">❄ Snow on</button>
+      <button id="music">🎵 Music off</button><button id="shake">👋 Shake</button>
+      <button id="undo">↩ Undo</button><button id="clear">🗑 Clear</button>
+    </div>
+    <p id="hint" aria-live="polite">Tap the tree to decorate. Drag to move. Tap a decoration to recolour it. Tap a gift for a wish.</p>
+  </aside>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
